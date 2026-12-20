@@ -1,0 +1,12 @@
+Toaster-Exil — Sci-Fi Sitcom Toon · asset sources & licences
+
+Voices       ElevenLabs, model eleven_v4, generated with the user's ElevenLabs account (use under ElevenLabs' terms for that account).
+             Ottokar: library voice "Christoph – kalte deutsche Präzision". Benno: library voice "Tibble Tink – Quirky & Zippy".
+             Raw takes in voices/raw/, processed by voice.py.
+Music        Original score, synthesized in code (music/score.py, numpy). No samples.
+Sound FX     Synthesized in code (mix.py + Lemo-Opuscar core/audio/sfx.py). No samples.
+Fonts        Baloo 2 (Ek Type), VT323 (Peter Hull) — Google Fonts, SIL Open Font License 1.1. Unmodified latin subsets from fonts.gstatic.com.
+Artwork      All characters, creatures, props and backgrounds drawn procedurally in code (toon.js / chars.js / worlds.js).
+Code         Engine (toon.js), face helpers, score instruments and foley helpers adapted from the Lemo-Opuscar scifi-toon demo,
+             MIT License — https://github.com/lemomo-ai/lemo-opuscar
+Style        Inspired by adult-swim-era sci-fi sitcom cartoons. No characters, names, catchphrases, logos or props from any existing show are used.
